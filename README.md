@@ -33,13 +33,7 @@ The project followed a complete end-to-end data analytics workflow.
 
 ### 1. Data Collection
 
-The project began with three operational datasets obtained from Kaggle.
-
-- [`employee_df.csv`](employee_df.csv)
-- [`incident_df.csv`](incident_df.csv)
-- [`site_df.csv`](site_df.csv)
-
-These datasets served as the foundation for the system.
+The project began with operational datasets obtained from Kaggle. These datasets served as the foundation for the system and were cleaned and combined into the final business tables used in this project.
 
 ### 2. Data Cleaning & Transformation
 
@@ -60,11 +54,8 @@ was used to:
 The processed datasets include:
 
 - [`employee.csv`](employee.csv)
-- [`attendance.csv`](attendance.csv)
-- [`employee assignment.csv`](employee%20assignment.csv)
 - [`incident.csv`](incident.csv)
-- [`contract.csv`](contract.csv)
-- [`client.csv`](client.csv)
+- [`operations.csv`](operations.csv)
 - [`site.csv`](site.csv)
 
 ### 3. Database Development
@@ -73,9 +64,9 @@ The processed datasets were imported into a MySQL database.
 
 The SQL script:
 
-[`ssis_database_schema.sql`](ssis_database_schema.sql)
+[`SSIS_queries.sql`](SSIS_queries.sql)
 
-contains the database schema, table creation statements, relationships, and other SQL operations required to prepare the database for reporting.
+contains the SQL queries and operations used to clean, check, and prepare the database for reporting.
 
 ### 4. Business Intelligence Development
 
@@ -117,11 +108,15 @@ Provides insights into contracts, clients, contract values, commercial performan
 |------|-------------|
 | [`SSIS.pbix`](SSIS.pbix) | Interactive Power BI dashboard |
 | [`SSIS.ipynb`](SSIS.ipynb) | Python notebook used for data cleaning and transformation |
-| [`ssis_database_schema.sql`](ssis_database_schema.sql) | SQL database schema and database setup script |
-| [`employee_df.csv`](employee_df.csv) | Raw employee dataset |
-| [`incident_df.csv`](incident_df.csv) | Raw incident dataset |
-| [`site_df.csv`](site_df.csv) | Raw site dataset |
-| Processed CSV files | Normalized datasets used to build the SQL database |
+| [`SSIS_queries.sql`](SSIS_queries.sql) | SQL queries used to clean and prepare the database |
+| [`employee.csv`](employee.csv) | Final employee table |
+| [`incident.csv`](incident.csv) | Final incident table |
+| [`operations.csv`](operations.csv) | Final operations and attendance table |
+| [`site.csv`](site.csv) | Final site, client, and contract table |
+| [`SSIS.Overview.png`](SSIS.Overview.png) | Executive Overview dashboard preview |
+| [`SSIS.Workforce.png`](SSIS.Workforce.png) | Workforce Analytics dashboard preview |
+| [`SSIS.Operations.png`](SSIS.Operations.png) | Operations Analytics dashboard preview |
+| [`SSIS.Commercial.png`](SSIS.Commercial.png) | Commercial Analytics dashboard preview |
 
 ---
 
@@ -162,19 +157,19 @@ The Security Support Information System includes four interactive Power BI dashb
 
 ### Executive Overview Dashboard
 
-![Executive Overview](./ssis.Overview.png)
+![Executive Overview](./SSIS.Overview.png)
 
 ### Workforce Analytics Dashboard
 
-![Workforce Analytics](./ssis.Workforce.png)
+![Workforce Analytics](./SSIS.Workforce.png)
 
 ### Operations Analytics Dashboard
 
-![Operations Analytics](./ssis.Operations.png)
+![Operations Analytics](./SSIS.Operations.png)
 
 ### Commercial Analytics Dashboard
 
-![Commercial Analytics](./ssis.Commercial.png)
+![Commercial Analytics](./SSIS.Commercial.png)
 
 ---
 
@@ -183,5 +178,3 @@ The Security Support Information System includes four interactive Power BI dashb
 The Security Support Information System demonstrates how raw operational data can be transformed into a centralized Business Intelligence solution that supports strategic and operational decision-making within private security organizations.
 
 The project showcases the complete analytics lifecycle, from raw data acquisition and transformation through database development to interactive dashboard reporting.
-
----
